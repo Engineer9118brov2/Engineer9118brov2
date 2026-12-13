@@ -2,7 +2,7 @@
 
 # Hi, I'm Daniil 👋
 
-📍 Encino, Los Angeles &nbsp;·&nbsp; 🤖 AI-native builder &nbsp;·&nbsp; 🍎 Apple platforms &nbsp;·&nbsp; 13 years old
+📍 Fremont, CA &nbsp;·&nbsp; 🤖 AI-native builder &nbsp;·&nbsp; 🍎 Apple platforms &nbsp;·&nbsp; 13 years old
 
 Shipping production AI apps with Swift — before finishing middle school.
 
